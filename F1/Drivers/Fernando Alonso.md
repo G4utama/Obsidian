@@ -1,33 +1,32 @@
-## Data
-
-|      | Data                          |
-| ---- | ----------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/250px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](Spain)       |
-| DC   | 2                             |
-| Year | 2001, 2003-2018, 2021-Present |
+---
+Year: 2001, 2003-2018, 2021-Present
+Country: "[[Spain]]"
+DC: 2
+---
 ## History
 
-| Year |       Team       | Position | Win |
-| :--: | :--------------: | :------: | :-: |
-| 2025 | [[Aston Martin]] | 10       |     |
-| 2024 | [[Aston Martin]] | 9        |     |
-| 2023 | [[Aston Martin]] | 4        |     |
-| 2022 |    [[Alpine]]    | 9        |     |
-| 2021 |    [[Alpine]]    | 10       |     |
-| 2018 |   [[McLaren]]    | 11       |     |
-| 2017 |   [[McLaren]]    | 15       |     |
-| 2016 |   [[McLaren]]    | 10       |     |
-| 2015 |   [[McLaren]]    | 17       |     |
-| 2014 |   [[Ferrari]]    | 6        |     |
-| 2013 |   [[Ferrari]]    | 2        | 2   |
-| 2012 |   [[Ferrari]]    | 2        | 3   |
-| 2011 |   [[Ferrari]]    | 4        | 1   |
-| 2010 |   [[Ferrari]]    | 2        | 5   |
-| 2009 |     Renault      | 9        |     |
-| 2008 |     Renault      | 5        | 2   |
-| 2007 |     McLaren      | 3        | 4   |
-| 2006 |     Renault      | 1        | 7   |
-| 2005 |     Renault      | 1        | 7   |
-| 2004 |     Renault      | 4        |     |
-| 2003 |     Renault      | 6        | 1   |
-| 2001 |     Minardi      | 23       |     |
+| Year |       Team       | Position | Win  |
+| :--: | :--------------: | :------: | :--: |
+| 2026 | [[Aston Martin]] |   /22    | 0/23 |
+| 2025 | [[Aston Martin]] |  10/20   | 0/24 |
+| 2024 | [[Aston Martin]] |   9/20   | 0/24 |
+| 2023 | [[Aston Martin]] |   4/20   | 0/22 |
+| 2022 |    [[Alpine]]    |   9/20   | 0/22 |
+| 2021 |    [[Alpine]]    |  10/20   | 0/22 |
+| 2018 |   [[McLaren]]    |  11/22   | 0/21 |
+| 2017 |   [[McLaren]]    |  15/20   | 0/20 |
+| 2016 |   [[McLaren]]    |  10/22   | 0/21 |
+| 2015 |   [[McLaren]]    |  17/20   | 0/19 |
+| 2014 |   [[Ferrari]]    |   6/22   | 0/19 |
+| 2013 |   [[Ferrari]]    |   2/22   | 2/19 |
+| 2012 |   [[Ferrari]]    |   2/24   | 3/20 |
+| 2011 |   [[Ferrari]]    |   4/24   | 1/19 |
+| 2010 |   [[Ferrari]]    |   2/24   | 5/19 |
+| 2009 |     Renault      |   9/20   | 0/17 |
+| 2008 |     Renault      |   5/22   | 2/18 |
+| 2007 |     McLaren      |   3/22   | 4/17 |
+| 2006 |     Renault      |   1/22   | 7/18 |
+| 2005 |     Renault      |   1/20   | 7/19 |
+| 2004 |     Renault      |   4/20   | 0/18 |
+| 2003 |     Renault      |   6/20   | 1/16 |
+| 2001 |     Minardi      |  23/22   | 0/17 |

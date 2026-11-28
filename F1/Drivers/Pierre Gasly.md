@@ -1,20 +1,19 @@
-## Data
-
-|      | Data                                                                                                                                                                                       |
-| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/250px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](France) |
-| DC   | 0                                                                                                                                                                                          |
-| Year | 2017-Present                                                                                                                                                                               |
+---
+Year: 2017-Present
+Country: "[[France]]"
+DC: 0
+---
 ## History
 
-| Year |           Team           | Position | Win |
-| :--: | :----------------------: | :------: | :-: |
-| 2025 |        [[Alpine]]        | 18       |     |
-| 2024 |        [[Alpine]]        | 10       |     |
-| 2023 |        [[Alpine]]        | 11       |     |
-| 2022 |        AlphaTauri        | 14       |     |
-| 2021 |        AlphaTauri        | 9        |     |
-| 2020 |        AlphaTauri        | 10       | 1   |
-| 2019 | [[Red Bull]], Toro Rosso | 7        |     |
-| 2018 |        Toro Rosso        | 15       |     |
-| 2017 |        Toro Rosso        | 21       |     |
+| Year |           Team           | Position | Win  |
+| :--: | :----------------------: | :------: | :--: |
+| 2026 |        [[Alpine]]        |   /22    | 0/23 |
+| 2025 |        [[Alpine]]        |  18/20   | 0/24 |
+| 2024 |        [[Alpine]]        |  10/20   | 0/24 |
+| 2023 |        [[Alpine]]        |  11/20   | 0/22 |
+| 2022 |        AlphaTauri        |  14/20   | 0/22 |
+| 2021 |        AlphaTauri        |   9/20   | 0/22 |
+| 2020 |        AlphaTauri        |  10/20   | 1/17 |
+| 2019 | [[Red Bull]], Toro Rosso |   7/20   | 0/21 |
+| 2018 |        Toro Rosso        |  15/22   | 0/21 |
+| 2017 |        Toro Rosso        |  21/20   | 0/20 |

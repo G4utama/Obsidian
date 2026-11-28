@@ -1,20 +1,19 @@
-## Data
-
-|      | Data                      |
-| ---- | ------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/250px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](France) |
-| DC   | 0                         |
-| Year | 2016-2018, 2020-2026      |
+---
+Year: 2016-2018, 2020-2026
+Country: "[[France]]"
+DC: 0
+---
 ## History
 
-| Year |    Team     | Position | Win |
-|:----:|:-----------:|:--------:|:---:|
-| 2025 |  [[Haas]]   | 15       |     |
-| 2024 | [[Alpine]]  | 14       |     |
-| 2023 | [[Alpine]]  | 12       |     |
-| 2022 | [[Alpine]]  | 8        |     |
-| 2021 | [[Alpine]]  | 11       | 1   |
-| 2020 |   Renault   | 12       |     |
-| 2018 | Force India | 12       |     |
-| 2017 | Force India | 8        |     |
-| 2016 |    Manor    | 23       |     |
+| Year |    Team     | Position | Win  |
+| :--: | :---------: | :------: | :--: |
+| 2026 |  [[Haas]]   |   /22    | 0/23 |
+| 2025 |  [[Haas]]   |  15/20   | 0/24 |
+| 2024 | [[Alpine]]  |  14/20   | 0/24 |
+| 2023 | [[Alpine]]  |  12/20   | 0/22 |
+| 2022 | [[Alpine]]  |   8/20   | 0/22 |
+| 2021 | [[Alpine]]  |  11/20   | 1/22 |
+| 2020 |   Renault   |  12/20   | 0/17 |
+| 2018 | Force India |  12/22   | 0/21 |
+| 2017 | Force India |   8/20   | 0/20 |
+| 2016 |    Manor    |  23/22   | 0/21 |

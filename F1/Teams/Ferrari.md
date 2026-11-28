@@ -10,6 +10,7 @@ Next: "-"
 
 | Year |                                                                                             Driver                                                                                              |                 Position                 |  Win  |
 | :--: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2026 |                                                                            [[Lewis Hamilton]]<br>[[Charles Leclerc]]                                                                            |                   /11                    | 2/23  |
 | 2025 |                                                                            [[Lewis Hamilton]]<br>[[Charles Leclerc]]                                                                            |                   4/10                   | 0/24  |
 | 2024 |                                                                  [[Charles Leclerc]]<br>[[Carlos Sainz]]<br>[[Oliver Bearman]]                                                                  |                   2/10                   | 5/24  |
 | 2023 |                                                                             [[Charles Leclerc]]<br>[[Carlos Sainz]]                                                                             |                   3/10                   | 1/22  |
@@ -86,4 +87,3 @@ Next: "-"
 | 1952 |                                                      Alberto Ascari<br>Giuseppe Farina<br>Andre Simon<br>Piero Taruffi<br>Luigi Villoresi                                                       |                                          |  7/8  |
 | 1951 |                                                           Alberto Ascari<br>José Froilán González<br>Piero Taruffi<br>Luigi Villoresi                                                           |                                          |  3/8  |
 | 1950 |                                                             Alberto Ascari<br>Dorino Serafini<br>Raymond Sommer<br>Luigi Villoresi                                                              |                                          |  0/7  |
-asd

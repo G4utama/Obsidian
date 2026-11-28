@@ -1,18 +1,17 @@
-## Data
-
-|      | Data                                      |
-| ---- | ----------------------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/250px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](United_Kingdom) |
-| DC   | 0                                         |
-| Year | 2019-Present                              |
+---
+Year: 2019-Present
+Country: "[[United Kingdom]]"
+DC: 0
+---
 ## History
 
-| Year |            Team            | Position | Win |
-| :--: | :------------------------: | :------: | :-: |
-| 2025 |        [[Mercedes]]        | 4        | 2   |
-| 2024 |        [[Mercedes]]        | 6        | 2   |
-| 2023 |        [[Mercedes]]        | 8        |     |
-| 2022 |        [[Mercedes]]        | 4        | 1   |
-| 2021 |        [[Williams]]        | 15       |     |
-| 2020 | [[Williams]], [[Mercedes]] | 18       |     |
-| 2019 |        [[Williams]]        | 20       |     |
+| Year |            Team            | Position | Win  |
+| :--: | :------------------------: | :------: | :--: |
+| 2026 |        [[Mercedes]]        |   /22    | 3/23 |
+| 2025 |        [[Mercedes]]        |   4/20   | 2/24 |
+| 2024 |        [[Mercedes]]        |   6/20   | 2/24 |
+| 2023 |        [[Mercedes]]        |   8/20   | 0/22 |
+| 2022 |        [[Mercedes]]        |   4/20   | 1/22 |
+| 2021 |        [[Williams]]        |  15/20   | 0/22 |
+| 2020 | [[Williams]], [[Mercedes]] |  18/20   | 0/17 |
+| 2019 |        [[Williams]]        |  20/20   | 0/21 |

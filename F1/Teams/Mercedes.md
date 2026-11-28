@@ -9,6 +9,7 @@ Next: "-"
 ## History
 | Year |                                               Driver                                               |                 Position                 |  Win  |
 | :--: | :------------------------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2026 |                              [[Kimi Antonelli]]<br>[[George Russell]]                              |                   /11                    | 12/23 |
 | 2025 |                              [[Kimi Antonelli]]<br>[[George Russell]]                              |                   2/10                   | 2/24  |
 | 2024 |                              [[Lewis Hamilton]]<br>[[George Russell]]                              |                   4/10                   | 4/24  |
 | 2023 |                              [[Lewis Hamilton]]<br>[[George Russell]]                              |                   2/10                   | 0/22  |

@@ -1,6 +1,6 @@
 ---
 Year: 1966-Present
-Country: "[[United_Kingdom]]"
+Country: "[[United Kingdom]]"
 CC: 10
 DC: 13
 Previous: "-"
@@ -9,6 +9,7 @@ Next: "-"
 ## History
 | Year |                                             Driver                                             |                 Position                 |  Win  |
 | :--: | :--------------------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2026 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              |                   /11                    | 3/23  |
 | 2025 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              | <span style='color: yellow;'>1</span>/10 | 14/24 |
 | 2024 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              | <span style='color: yellow;'>1</span>/10 | 6/24  |
 | 2023 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              |                   4/10                   | 0/22  |

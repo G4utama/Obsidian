@@ -1,13 +1,12 @@
-## Data
-
-|      | Data                                                                                                                                                                                                     |
-| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/250px-Flag_of_Argentina.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](Argentina) |
-| DC   | 0                                                                                                                                                                                                        |
-| Year | 2024-Present                                                                                                                                                                                             |
+---
+Year: 2024-Present
+Country: "[[Argentina]]"
+DC: 0
+---
 ## History
 
-| Year |     Team     | Position | Win |
-| :--: | :----------: | :------: | :-: |
-| 2025 |  [[Alpine]]  | 20       |     |
-| 2024 | [[Williams]] | 19       |     |
+| Year |     Team     | Position | Win  |
+| :--: | :----------: | :------: | :--: |
+| 2026 |  [[Alpine]]  |   /22    | 0/23 |
+| 2025 |  [[Alpine]]  |  20/20   | 0/24 |
+| 2024 | [[Williams]] |  19/20   | 0/24 |

@@ -1,14 +1,13 @@
-## Data
-
-|      | Data                                |
-| ---- | ----------------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/250px-Flag_of_New_Zealand.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](New_Zealand) |
-| DC   | 0                                   |
-| Year | 2023-Present                        |
+---
+Year: 2023-Present
+Country: "[[New Zealand]]"
+DC: 0
+---
 ## History
 
-| Year |              Team              | Position | Win |
-| :--: | :----------------------------: | :------: | :-: |
-| 2025 | [[Red Bull]], [[Racing Bulls]] | 14       |     |
-| 2024 |        [[Racing Bulls]]        | 21       |     |
-| 2023 |           AlphaTauri           | 20       |     |
+| Year |                         Team                         | Position | Win  |
+| :--: | :--------------------------------------------------: | :------: | :--: |
+| 2026 | [[Racing Bulls]]<br>[[Red Bull]]<br>[[Racing Bulls]] |   /22    | 0/23 |
+| 2025 |           [[Red Bull]]<br>[[Racing Bulls]]           |  14/20   | 0/24 |
+| 2024 |                   [[Racing Bulls]]                   |  21/20   | 0/24 |
+| 2023 |                      AlphaTauri                      |  20/20   | 0/22 |

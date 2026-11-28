@@ -8,6 +8,6 @@ Next: "-"
 ---
 ## History
 
-| Year | Driver | Position | Win |
-| :--: | :----: | :------: | :-: |
-|      |        |          |     |
+| Year |                    Driver                    | Position | Win  |
+| :--: | :------------------------------------------: | :------: | :--: |
+| 2026 | [[Gabriel Bortoleto]]<br>[[Nico Hülkenberg]] |   /11    | 0/23 |

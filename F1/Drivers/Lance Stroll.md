@@ -1,20 +1,19 @@
-## Data
-
-|      | Data                                                                                                                                                                                                                        |
-| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flag | [![48](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/250px-Flag_of_Canada_%28Pantone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](Canada) |
-| DC   | 0                                                                                                                                                                                                                           |
-| Year | 2017-Present                                                                                                                                                                                                                |
+---
+Year: 2017-Present
+Country: "[[Canada]]"
+DC: 0
+---
 ## History
 
-| Year |       Team       | Position | Win |
-| :--: | :--------------: | :------: | :-: |
-| 2025 | [[Aston Martin]] | 16       |     |
-| 2024 | [[Aston Martin]] | 13       |     |
-| 2023 | [[Aston Martin]] | 10       |     |
-| 2022 | [[Aston Martin]] | 15       |     |
-| 2021 | [[Aston Martin]] | 13       |     |
-| 2020 |   Racing Point   | 11       |     |
-| 2019 |   Racing Point   | 15       |     |
-| 2018 |   [[Williams]]   | 18       |     |
-| 2017 |   [[Williams]]   | 12       |     |
+| Year |       Team       | Position | Win  |
+| :--: | :--------------: | :------: | :--: |
+| 2026 | [[Aston Martin]] |   /22    | 0/23 |
+| 2025 | [[Aston Martin]] |  16/20   | 0/24 |
+| 2024 | [[Aston Martin]] |  13/20   | 0/24 |
+| 2023 | [[Aston Martin]] |  10/20   | 0/22 |
+| 2022 | [[Aston Martin]] |  15/20   | 0/22 |
+| 2021 | [[Aston Martin]] |  13/20   | 0/22 |
+| 2020 |   Racing Point   |  11/20   | 0/17 |
+| 2019 |   Racing Point   |  15/20   | 0/21 |
+| 2018 |   [[Williams]]   |  18/22   | 0/21 |
+| 2017 |   [[Williams]]   |  12/20   | 0/20 |

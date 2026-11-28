@@ -1,6 +1,6 @@
 ---
 Year: 1977-Present
-Country: "[[United_Kingdom]]"
+Country: "[[United Kingdom]]"
 CC: 9
 DC: 7
 Previous: "-"
@@ -9,6 +9,7 @@ Next: "-"
 ## History
 | Year |                                        Driver                                         |                 Position                 |  Win  |
 | :--: | :-----------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2026 |                        [[Alexander Albon]]<br>[[Carlos Sainz]]                        |                   /11                    | 0/23  |
 | 2025 |                        [[Alexander Albon]]<br>[[Carlos Sainz]]                        |                   5/10                   | 0/24  |
 | 2024 |             [[Alexander Albon]]<br>Logan Sargeant<br>[[Franco Colapinto]]             |                   9/10                   | 0/24  |
 | 2023 |                         [[Alexander Albon]]<br>Logan Sargeant                         |                   7/10                   | 0/22  |
