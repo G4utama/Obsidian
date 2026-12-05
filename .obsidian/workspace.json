@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "f11154a3ad8a8337",
+    "type": "split",
+    "children": [
+      {
+        "id": "2a06121d8d178f87",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a6aa6fa8549c16d3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "48e6bb5eeb22b9b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ceee89675de1e6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0aec792cddf48ada",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0f77d28314180bbe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dda500972d2de93d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "cdc48b6e24246fe3",
+    "type": "split",
+    "children": [
+      {
+        "id": "9476a7c27d7376fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f3edfe8c3261848",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "F1/drivers/Kimi Antonelli.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "dfc420a7ec10b239",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "F1/drivers/Kimi Antonelli.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e77450920bb31738",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "62532f2d325a2256",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "70d99d7c38874779",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obisidian-note-linker:Note Linker": false
+    }
+  },
+  "active": "0aec792cddf48ada",
+  "lastOpenFiles": [
+    "Space/Spacecraft/LEO.md",
+    "World/South America/Brazil.md",
+    "World/South America/Argentina.md",
+    "World/Oceania/New Zealand.md",
+    "World/Oceania/Australia.md",
+    "World/North America/United States of America.md",
+    "World/North America/Mexico.md",
+    "World/North America/Canada.md",
+    "World/Europe/United Kingdom.md",
+    "World/Europe/Switzerland.md",
+    "World/Europe/Spain.md",
+    "World/Europe/Russia.md",
+    "World/Europe/Poland.md",
+    "World/Europe/Netherlands.md",
+    "World/Europe/Monaco.md",
+    "World/Europe/Italy.md",
+    "World/Europe/Ireland.md",
+    "World/Europe/Germany.md",
+    "World/Europe/France.md",
+    "World/Europe/Finland.md",
+    "World/Europe/Czechia.md",
+    "World/Europe/Austria.md",
+    "World/Asia/Thailand.md",
+    "World/Asia/Japan.md",
+    "World/Asia/India.md",
+    "World/Asia/China.md",
+    "Space/Missions/Orion",
+    "Space/Missions/Apollo",
+    "Other",
+    "Space/Spacecraft",
+    "ObsidianToSmist",
+    "Space/Missions",
+    "Space",
+    "F1/Drivers/Old",
+    "ToSmist",
+    "md",
+    "assets/World.png",
+    "assets/other/World.png",
+    "assets/other/population.png",
+    "assets/other/density.png",
+    "assets/other/area.png",
+    "assets/country/shape/South_America/Venezuela.png",
+    "assets/country/shape/South_America/Uruguay.png",
+    "assets/country/shape/South_America/Suriname.png",
+    "assets/country/shape/South_America/Peru.png",
+    "assets/country/shape/South_America/Paraguay.png"
+  ]
+}

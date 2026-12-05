@@ -1,10 +1,11 @@
 ---
 Full Name: Italian Republic
 Native Name: Repubblica Italiana
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Rome
-Language: Italian
 Currency: EUR
+Language: Italian
 Timezone: UTC+01
 ---
 ## Flag

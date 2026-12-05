@@ -11,6 +11,7 @@ Next: "-"
 
 | Year |                                   Driver                                    | Position | Win  |
 | :--: | :-------------------------------------------------------------------------: | :------: | :--: |
+| 2027 |                   [[Oliver Bearman]]<br>[[Rafael Câmara]]                   |          |      |
 | 2026 | [[Oliver Bearman]]<br>[[Esteban Ocon]]<br>Ryo Hirakawa<br>[[Rafael Câmara]] |   /11    | 0/23 |
 | 2025 |                   [[Oliver Bearman]]<br>[[Esteban Ocon]]                    |   8/10   | 0/24 |
 | 2024 |        [[Nico Hülkenberg]]<br>Kevin Magnussen<br>[[Oliver Bearman]]         |   7/10   | 0/24 |

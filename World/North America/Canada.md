@@ -1,9 +1,12 @@
 ---
 Full Name: Canada
 Native Name: Canada
+Sovereignty: Sovereign
 Continent: North America
 Capital: Ottawa
-Language: English, French
+Language:
+  - English
+  - French
 Currency: CAD
 Timezone: UTC-5 to UTC-8
 ---

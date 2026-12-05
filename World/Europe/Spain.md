@@ -1,6 +1,7 @@
 ---
 Full Name: Kingdom of Spain
 Native Name: Reino de España
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Madrid
 Language: Spanish

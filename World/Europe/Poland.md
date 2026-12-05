@@ -1,6 +1,7 @@
 ---
 Full Name: Republic of Poland
 Native Name: Rzeczpospolita Polska
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Warsaw
 Language: Polish

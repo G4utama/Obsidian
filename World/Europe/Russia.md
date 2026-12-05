@@ -1,6 +1,7 @@
 ---
 Full Name: Russian Federation
 Native Name: Российская Федерация
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Moscow
 Language: Russian

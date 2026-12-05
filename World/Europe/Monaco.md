@@ -1,9 +1,13 @@
 ---
 Full Name: Principality of Monaco
 Native Name: Prinçipatu de Mùnegu
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Monaco
-Language: Monégasque, French, Italian
+Language:
+  - Monégasque
+  - French
+  - Italian
 Currency: EUR
 Timezone: UTC+01
 ---

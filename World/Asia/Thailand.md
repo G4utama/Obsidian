@@ -1,6 +1,7 @@
 ---
 Full Name: Kingdom of Thailand
 Native Name: ราชอาณาจักรไทย
+Sovereignty: Sovereign
 Continent: Asia
 Capital: Bangkok
 Language: Thai

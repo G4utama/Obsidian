@@ -9,6 +9,7 @@ Next: "-"
 ## History
 | Year |                                        Driver                                         |                 Position                 |  Win  |
 | :--: | :-----------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2027 |                        [[Alexander Albon]]<br>[[Carlos Sainz]]                        |                                          |       |
 | 2026 |                        [[Alexander Albon]]<br>[[Carlos Sainz]]                        |                   /11                    | 0/23  |
 | 2025 |                        [[Alexander Albon]]<br>[[Carlos Sainz]]                        |                   5/10                   | 0/24  |
 | 2024 |             [[Alexander Albon]]<br>Logan Sargeant<br>[[Franco Colapinto]]             |                   9/10                   | 0/24  |

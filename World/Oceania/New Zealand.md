@@ -1,9 +1,12 @@
 ---
 Full Name: New Zealand
 Native Name: Aotearoa
+Sovereignty: Sovereign
 Continent: Oceania
 Capital: Wellington
-Language: English, Maori
+Language:
+  - English
+  - Maori
 Currency: NZD
 Timezone: UTC+12 to UTC+13
 ---

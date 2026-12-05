@@ -1,6 +1,7 @@
 ---
 Full Name: Czech Republic
 Native Name: Česká republika
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Prague
 Language: Czech

@@ -1,6 +1,7 @@
 ---
 Full Name: Federative Republic of Brazil
 Native Name: República Federativa do Brasil
+Sovereignty: Sovereign
 Continent: South America
 Capital: Brasilia
 Language: Portuguese

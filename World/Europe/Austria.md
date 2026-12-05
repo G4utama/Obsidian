@@ -1,6 +1,7 @@
 ---
 Full Name: Republic of Austria
 Native Name: Republik Österreich
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Vienna
 Language: German

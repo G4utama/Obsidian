@@ -1,6 +1,7 @@
 ---
 Full Name: Federal Republic of Germany
 Native Name: Bundesrepublik Deutschland
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Berlin
 Language: German

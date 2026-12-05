@@ -1,6 +1,7 @@
 ---
 Full Name: Commonwealth of Australia
 Native Name: Australia
+Sovereignty: Sovereign
 Continent: Oceania
 Capital: Canberra
 Language: English

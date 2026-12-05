@@ -1,9 +1,12 @@
 ---
 Full Name: Republic of Finland
 Native Name: Suomen tasavalta
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Helsinki
-Language: Finnish, Swedish
+Language:
+  - Finnish
+  - Swedish
 Currency: EUR
 Timezone: UTC+02
 ---

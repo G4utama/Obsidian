@@ -1,6 +1,7 @@
 ---
 Full Name: United Mexican States
 Native Name: Estados Unidos Mexicanos
+Sovereignty: Sovereign
 Continent: North America
 Capital: Mexico City
 Language: Spanish

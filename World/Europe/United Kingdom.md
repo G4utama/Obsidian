@@ -1,6 +1,7 @@
 ---
 Full Name: United Kingdom of Great Britain and Northern Ireland
 Native Name: United Kingdom of Great Britain and Northern Ireland
+Sovereignty: Sovereign
 Continent: Europe
 Capital: London
 Language: English

@@ -1,0 +1,3 @@
+---
+Acronym: Launch Escape System
+---

@@ -1,0 +1,3 @@
+---
+Acronym: Spacecraft–LM Adapter
+---

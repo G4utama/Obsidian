@@ -9,6 +9,7 @@ Next: "-"
 ## History
 | Year |                                             Driver                                             |                 Position                 |  Win  |
 | :--: | :--------------------------------------------------------------------------------------------: | :--------------------------------------: | :---: |
+| 2027 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              |                                          |       |
 | 2026 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              |                   /11                    | 3/23  |
 | 2025 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              | <span style='color: yellow;'>1</span>/10 | 14/24 |
 | 2024 |                             [[Lando Norris]]<br>[[Oscar Piastri]]                              | <span style='color: yellow;'>1</span>/10 | 6/24  |

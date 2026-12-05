@@ -1,6 +1,7 @@
 ---
 Full Name: Netherlands
 Native Name: Nederland
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Amsterdam
 Language: Dutch

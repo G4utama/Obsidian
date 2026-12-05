@@ -1,6 +1,7 @@
 ---
 Full Name: United States of America
 Native Name: United States of America
+Sovereignty: Sovereign
 Continent: North America
 Capital: Washington, D.C.
 Language: English

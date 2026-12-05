@@ -1,0 +1,19 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Driver Championship": "number",
+    "asd": "date",
+    "Constructor Championship": "number",
+    "CC": "number",
+    "DC": "number",
+    "Next": "multitext",
+    "Previous": "multitext",
+    "Country": "multitext",
+    "Language": "multitext",
+    "Date": "date",
+    "Crew": "multitext",
+    "End date": "date"
+  }
+}

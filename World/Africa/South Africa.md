@@ -1,9 +1,12 @@
 ---
 Full Name: Republic of South Africa
 Native Name: Republiek van Suid-Afrika
+Sovereignty: Sovereign
 Continent: Africa
 Capital: Cape Town
-Language: English, Afrikaans
+Language:
+  - English
+  - Afrikaans
 Currency: ZAR
 Timezone: UTC+02
 ---

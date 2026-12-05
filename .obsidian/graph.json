@@ -1,0 +1,44 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:F1",
+      "color": {
+        "a": 1,
+        "rgb": 8323072
+      }
+    },
+    {
+      "query": "path:World ",
+      "color": {
+        "a": 1,
+        "rgb": 32512
+      }
+    },
+    {
+      "query": "path:Space",
+      "color": {
+        "a": 1,
+        "rgb": 127
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.398713248970312,
+  "repelStrength": 10.0038862753119,
+  "linkStrength": 0.702006545305789,
+  "linkDistance": 250,
+  "scale": 0.16348370567219442,
+  "close": true
+}

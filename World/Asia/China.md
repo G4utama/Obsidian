@@ -1,6 +1,7 @@
 ---
 Full Name: People's Republic of China
 Native Name: 中华人民共和国
+Sovereignty: Sovereign
 Continent: Asia
 Capital: Beijing
 Language: Mandarin

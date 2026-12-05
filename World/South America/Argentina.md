@@ -1,6 +1,7 @@
 ---
 Full Name: Argentine Republic
 Native Name: República Argentina
+Sovereignty: Sovereign
 Continent: South America
 Capital: Buenos Aires
 Language: Spanish

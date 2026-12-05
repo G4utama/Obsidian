@@ -1,6 +1,7 @@
 ---
 Full Name: French Republic
 Native Name: République française
+Sovereignty: Sovereign
 Continent: Europe
 Capital: Paris
 Language: French
