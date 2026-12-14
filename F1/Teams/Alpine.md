@@ -10,8 +10,8 @@ Next: "-"
 
 | Year |                         Driver                          | Position | Win  |
 | :--: | :-----------------------------------------------------: | :------: | :--: |
-| 2027 |        [[Franco Colapinto]]<br>[[Pierre Gasly]]         |          |      |
-| 2026 |        [[Franco Colapinto]]<br>[[Pierre Gasly]]         |   /11    | 0/23 |
+| 2027 |        [[Franco Colapinto]]<br>[[Pierre Gasly]]         |   /11    | /24  |
+| 2026 |        [[Franco Colapinto]]<br>[[Pierre Gasly]]         |   6/11   | 0/23 |
 | 2025 | Jack Doohan<br>[[Franco Colapinto]]<br>[[Pierre Gasly]] |  10/10   | 0/24 |
 | 2024 |   [[Pierre Gasly]]<br>[[Esteban Ocon]]<br>Jack Doohan   |   6/10   | 0/24 |
 | 2023 |          [[Pierre Gasly]]<br>[[Esteban Ocon]]           |   6/10   | 0/22 |

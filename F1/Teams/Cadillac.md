@@ -10,5 +10,5 @@ Next: "-"
 
 | Year |                 Driver                  | Position | Win  |
 | :--: | :-------------------------------------: | :------: | :--: |
-| 2027 | [[Valtteri Bottas]]<br>[[Sergio Pérez]] |          |      |
-| 2026 | [[Valtteri Bottas]]<br>[[Sergio Pérez]] |   /11    | 0/23 |
+| 2027 | [[Valtteri Bottas]]<br>[[Sergio Pérez]] |   /11    | /24  |
+| 2026 | [[Valtteri Bottas]]<br>[[Sergio Pérez]] |  11/11   | 0/23 |

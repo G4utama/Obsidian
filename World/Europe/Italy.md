@@ -19,30 +19,3 @@ Adopted: 18/06/1946
 | Green | 33.3 |  (0, 140, 69)   | 009246 |
 | White | 33.3 | (244, 249, 255) | F4F9FF |
 |  Red  | 33.3 |  (205, 33, 42)  | CE2B37 |
-
-## Regions
-
-|         Name          |  Capital   |
-| :-------------------: | :--------: |
-|        Abruzzo        |  L'Aquila  |
-|      Basilicata       |  Potenza   |
-|       Calabria        | Catanzaro  |
-|       Campania        |   Napoli   |
-|    Emilia Romagna     |  Bologna   |
-| Friuli Venezia Giulia |  Trieste   |
-|         Lazio         |    Roma    |
-|        Liguria        |   Genova   |
-|       Lombardia       |   Milano   |
-|        Marche         |   Ancona   |
-|        Molise         | Campobasso |
-|       Piemonte        |   Torino   |
-|        Puglia         |    Bari    |
-|       Sardegna        |  Cagliari  |
-|        Sicilia        |  Palermo   |
-|        Toscana        |  Firenze   |
-|  Trentino Alto Adige  |   Trento   |
-|        Umbria         |  Perugia   |
-|     Valle D'Aosta     |   Aosta    |
-|        Veneto         |  Venezia   |
-
-

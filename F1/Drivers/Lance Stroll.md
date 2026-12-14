@@ -7,8 +7,8 @@ DC: 0
 
 | Year |       Team       | Position | Win  |
 | :--: | :--------------: | :------: | :--: |
-| 2027 | [[Aston Martin]] |          |      |
-| 2026 | [[Aston Martin]] |   /22    | 0/23 |
+| 2027 | [[Aston Martin]] |   /22    | /24  |
+| 2026 | [[Aston Martin]] |  22/22   | 0/23 |
 | 2025 | [[Aston Martin]] |  16/20   | 0/24 |
 | 2024 | [[Aston Martin]] |  13/20   | 0/24 |
 | 2023 | [[Aston Martin]] |  10/20   | 0/22 |

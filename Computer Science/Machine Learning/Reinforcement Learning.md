@@ -1,0 +1,3 @@
+- agisce in base all'ambiente
+- l'algoritmo impara a reagire all'ambiente e a tenere comportamenti intelligenti
+- Obiettivo: ottimizzare la funzione, ovvero le task che deve produrre l'agente

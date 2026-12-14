@@ -1,0 +1,3 @@
+- agisce in base ai dati
+- l'algoritmo individua similitudini e strutture nascoste all'interno dei dati (clustering)
+- Obiettivo: trovare la regolarità o pattern sui dati

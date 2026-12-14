@@ -1,0 +1,11 @@
+```c
+CountingSort(A, B, k)
+	C[0..k] = 0
+	for j = 1 to A.length
+		C[A[j]]++
+	for i = 1 to k
+		C[i] += C[i-1]
+	for j = A.length down to 1
+		B[C[A[j]]] = A[j]
+		C[A[j]]--
+```

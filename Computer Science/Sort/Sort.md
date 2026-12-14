@@ -1,0 +1,5 @@
+- [[CountingSort]]
+- [[HeapSort]]
+- [[InsertionSort]]
+- [[MergeSort]]
+- [[QuickSort]]

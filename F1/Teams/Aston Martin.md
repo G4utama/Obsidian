@@ -10,8 +10,8 @@ Next: "-"
 
 | Year |                           Driver                            | Position | Win  |
 | :--: | :---------------------------------------------------------: | :------: | :--: |
-| 2027 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |          |      |
-| 2026 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |   /11    | 0/23 |
+| 2027 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |   /11    | /24  |
+| 2026 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |  10/11   | 0/23 |
 | 2025 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |   7/10   | 0/24 |
 | 2024 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |   5/10   | 0/24 |
 | 2023 |           [[Fernando Alonso]]<br>[[Lance Stroll]]           |   5/10   | 0/22 |

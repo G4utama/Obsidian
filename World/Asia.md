@@ -1,0 +1,49 @@
+| Country                  |
+| ------------------------ |
+| [[Afghanistan]]          |
+| [[Armenia]]              |
+| [[Azerbaijan]]           |
+| [[Bahrain]]              |
+| [[Bangladesh]]           |
+| [[Bhutan]]               |
+| [[Brunei]]               |
+| [[Cambodia]]             |
+| [[China]]                |
+| [[Cyprus]]               |
+| [[Georgia]]              |
+| [[India]]                |
+| [[Indonesia]]            |
+| [[Iran]]                 |
+| [[Iraq]]                 |
+| [[Japan]]                |
+| [[Jordan]]               |
+| [[Kazakhstan]]           |
+| [[Kuwait]]               |
+| [[Kyrgyzstan]]           |
+| [[Laos]]                 |
+| [[Lebanon]]              |
+| [[Malaysia]]             |
+| [[Maldives]]             |
+| [[Mongolia]]             |
+| [[Myanmar]]              |
+| [[Nepal]]                |
+| [[North Korea]]          |
+| [[Oman]]                 |
+| [[Pakistan]]             |
+| [[Philippines]]          |
+| [[Qatar]]                |
+| [[Saudi Arabia]]         |
+| [[Singapore]]            |
+| [[South Korea]]          |
+| [[Sri Lanka]]            |
+| [[Syria]]                |
+| [[Taiwan]]               |
+| [[Tajikistan]]           |
+| [[Thailand]]             |
+| [[Timor Leste]]          |
+| [[Turkiye]]              |
+| [[Turkmenistan]]         |
+| [[United Arab Emirates]] |
+| [[Uzbekistan]]           |
+| [[Vietnam]]              |
+| [[Yemen]]                |

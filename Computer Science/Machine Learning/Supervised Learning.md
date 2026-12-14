@@ -1,0 +1,4 @@
+- Agisce in base all'attività
+- L'algoritmo prevede il comportamento di un agente, utilizzando l'esperienza del passato tramite principalmente algoritmi di regressione e classificazione
+- Obiettivo: algoritmo fornisca una risposta corretta a ogni esempio nel dataset
+- Presuppone che i dati siano delle coppie (x,y) e ci sia una funzione di apprendimento che cattura le informazioni da ogni esempio. Quindi viene costruita una funzione h che data in input una x, deve produrre il corrispettivo y correttamente. Quindi all'inizio deve mappare, dai dati forniti, possibilmente tutti i tipi di x con la corrispettiva y dal dataset fornito per il training

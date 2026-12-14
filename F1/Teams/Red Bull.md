@@ -9,9 +9,9 @@ Next: "-"
 ## History
 | Year |                            Driver                             |                 Position                 |  Win  |
 | :--: | :-----------------------------------------------------------: | :--------------------------------------: | :---: |
-| 2027 |            [[Isack Hadjar]]<br>[[Max Verstappen]]             |                                          |       |
-| 2026 |   [[Isack Hadjar]]<br>[[Max Verstappen]]<br>[[Liam Lawson]]   |                   /11                    | 4/23  |
-| 2025 |     [[Liam Lawson]]<br>Yuki Tsunoda<br>[[Max Verstappen]]     |                   3/10                   | 8/24  |
+| 2027 |            [[Isack Hadjar]]<br>[[Max Verstappen]]             |                   /11                    |  /24  |
+| 2026 |   [[Isack Hadjar]]<br>[[Max Verstappen]]<br>[[Liam Lawson]]   |                   3/11                   | 5/23  |
+| 2025 |   [[Liam Lawson]]<br>[[Yuki Tsunoda]]<br>[[Max Verstappen]]   |                   3/10                   | 8/24  |
 | 2024 |            [[Sergio Pérez]]<br>[[Max Verstappen]]             |                   3/10                   | 9/24  |
 | 2023 |            [[Sergio Pérez]]<br>[[Max Verstappen]]             | <span style='color: yellow;'>1</span>/10 | 21/22 |
 | 2022 |            [[Sergio Pérez]]<br>[[Max Verstappen]]             | <span style='color: yellow;'>1</span>/10 | 17/22 |

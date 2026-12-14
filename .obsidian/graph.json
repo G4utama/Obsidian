@@ -11,21 +11,35 @@
       "query": "path:F1",
       "color": {
         "a": 1,
-        "rgb": 8323072
+        "rgb": 16719360
+      }
+    },
+    {
+      "query": "path:World/Europe/Italy",
+      "color": {
+        "a": 1,
+        "rgb": 35909
       }
     },
     {
       "query": "path:World ",
       "color": {
         "a": 1,
-        "rgb": 32512
+        "rgb": 8355584
       }
     },
     {
       "query": "path:Space",
       "color": {
         "a": 1,
-        "rgb": 127
+        "rgb": 736657
+      }
+    },
+    {
+      "query": "path:\"Computer Science\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 10158100
       }
     }
   ],
@@ -39,6 +53,6 @@
   "repelStrength": 10.0038862753119,
   "linkStrength": 0.702006545305789,
   "linkDistance": 250,
-  "scale": 0.16348370567219442,
+  "scale": 0.11660891579455737,
   "close": true
 }
